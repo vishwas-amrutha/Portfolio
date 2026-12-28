@@ -3,37 +3,37 @@
 /* Theme colors */
 :root {
   /* Light theme */
-  --background: #fafafa;
-  --foreground: #171717;
+  --background: #f8fafc;
+  --foreground: #0f172a;
   --card: #ffffff;
-  --card-foreground: #171717;
-  --primary: #6366f1;
+  --card-foreground: #0f172a;
+  --primary: #0e7490;
   --primary-foreground: #ffffff;
-  --secondary: #f4f4f5;
-  --secondary-foreground: #18181b;
-  --muted: #f4f4f5;
-  --muted-foreground: #71717a;
-  --accent: #f4f4f5;
-  --accent-foreground: #18181b;
-  --border: #e4e4e7;
-  --ring: #6366f1;
+  --secondary: #eef2f7;
+  --secondary-foreground: #1e293b;
+  --muted: #eef2f7;
+  --muted-foreground: #64748b;
+  --accent: #e0f2f7;
+  --accent-foreground: #164e63;
+  --border: #dbe3ec;
+  --ring: #0e7490;
 }
 
 .dark {
-  --background: #0a0a0a;
-  --foreground: #fafafa;
-  --card: #18181b;
-  --card-foreground: #fafafa;
-  --primary: #818cf8;
-  --primary-foreground: #0a0a0a;
-  --secondary: #27272a;
-  --secondary-foreground: #fafafa;
-  --muted: #27272a;
-  --muted-foreground: #a1a1aa;
-  --accent: #27272a;
-  --accent-foreground: #fafafa;
-  --border: #27272a;
-  --ring: #818cf8;
+  --background: #0b1220;
+  --foreground: #e6edf5;
+  --card: #111c2e;
+  --card-foreground: #e6edf5;
+  --primary: #38b6cf;
+  --primary-foreground: #06202a;
+  --secondary: #16233a;
+  --secondary-foreground: #e6edf5;
+  --muted: #16233a;
+  --muted-foreground: #94a8bd;
+  --accent: #12303d;
+  --accent-foreground: #c9eef7;
+  --border: #22334d;
+  --ring: #38b6cf;
 }
 
 @theme inline {
@@ -161,20 +161,17 @@ html {
 
 /* Gradient text */
 .gradient-text {
-  background: linear-gradient(135deg, #6366f1 0%, #a855f7 50%, #ec4899 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: var(--primary);
 }
 
 /* Glass effect */
 .glass {
-  background: rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(248, 250, 252, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
 }
 
 .dark .glass {
-  background: rgba(0, 0, 0, 0.3);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(11, 18, 32, 0.92);
+  border-bottom: 1px solid var(--border);
 }

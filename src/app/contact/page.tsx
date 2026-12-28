@@ -26,7 +26,7 @@ const socialLinks = [
     },
     {
         name: "LinkedIn",
-        href: "https://www.linkedin.com/in/vishwas-amrutha-37a19a224",
+        href: "https://www.linkedin.com/in/vishwas-amrutha",
         description: "Connect professionally",
         icon: (
             <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
@@ -64,7 +64,7 @@ export default function ContactPage() {
                 <div className="animate-fade-in text-center mb-8">
                     <SectionHeading
                         title="Get in Touch"
-                        subtitle="Have a project in mind or want to discuss potential opportunities? I'd love to hear from you."
+                        subtitle="Discussing a DevOps, Cloud, SRE or Platform role? I would love to hear from you."
                         centered
                     />
                 </div>
@@ -126,15 +126,14 @@ export default function ContactPage() {
                             </div>
 
                             {/* Additional Info */}
-                            <div className="bg-gradient-to-br from-primary/10 via-purple-500/10 to-primary/10 rounded-2xl p-4 md:p-5">
+                            <div className="bg-secondary border border-border rounded-2xl p-4 md:p-5">
                                 <h3 className="text-base font-semibold mb-2">
                                     Open to Opportunities
                                 </h3>
                                 <p className="text-muted-foreground text-sm leading-relaxed">
-                                    I am currently open to new opportunities and collaborations.
-                                    Whether you have a project that needs a skilled developer or
-                                    you are looking to add to your team, I would be happy to discuss
-                                    how I can contribute to your success.
+                                    I am open to DevOps, Cloud, SRE and Platform opportunities.
+                                    I own CI/CD for 20+ production services today and can
+                                    contribute to delivery and reliability from day one.
                                 </p>
                             </div>
                         </div>

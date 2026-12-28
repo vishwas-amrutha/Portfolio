@@ -8,8 +8,8 @@ export interface Education {
 export const education: Education[] = [
     {
         institution: "ACE Engineering College",
-        degree: "Bachelor of Technology",
-        year: "2025",
+        degree: "B.Tech, Computer Science & Engineering",
+        year: "2021 - 2025",
         cgpa: "8.6",
     },
 ];

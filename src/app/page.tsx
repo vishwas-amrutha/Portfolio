@@ -18,24 +18,24 @@ export default function Home() {
       {/* Scroll to top button for Projects section */}
       <ScrollTopButton />
       {/* Hero Section */}
-      <section className="min-h-[calc(100vh-4rem)] flex items-center justify-center relative overflow-hidden">
+      <section className="min-h-[calc(100vh-4rem)] flex items-center justify-center relative overflow-hidden py-14 sm:py-16">
         {/* Background gradient */}
-        <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-purple-500/5" />
+        <div className="absolute inset-0 bg-primary/[0.03]" />
 
         {/* Animated circles */}
         <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-primary/10 rounded-full blur-3xl animate-pulse" />
-        <div className="absolute bottom-1/4 right-1/4 w-64 h-64 bg-purple-500/10 rounded-full blur-3xl animate-pulse delay-500" />
+        <div className="absolute bottom-1/4 right-1/4 w-64 h-64 bg-primary/[0.04] rounded-full blur-3xl animate-pulse delay-500" />
 
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           {/* Profile Photo */}
-          <div className="animate-fade-in mb-8 mt-4 sm:mt-6 md:mt-8">
+          <div className="animate-fade-in mb-8">
             <div className="relative inline-block">
               {/* Gradient border effect */}
-              <div className="absolute -inset-1 bg-gradient-to-r from-primary via-purple-500 to-pink-500 rounded-full blur opacity-75 animate-pulse-glow" />
+              <div className="absolute -inset-1 bg-primary/25 rounded-full blur opacity-75 animate-pulse-glow" />
               <div className="relative w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48 rounded-full overflow-hidden border-4 border-background">
                 <Image
                   src="/profile.jpeg"
-                  alt="Profile photo"
+                  alt="Vishwas Amrutha"
                   fill
                   className="object-cover"
                   priority
@@ -83,17 +83,17 @@ export default function Home() {
               Welcome to my portfolio
             </p>
             <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6">
-              <span className="gradient-text">Full Stack Developer</span>
+              <span className="gradient-text">DevOps &amp; Cloud Engineer</span>
             </h1>
           </div>
 
           {/* Tagline */}
           <p className="text-lg sm:text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto mb-10 animate-fade-in delay-200">
-            Building production-ready applications with{" "}
-            <span className="text-foreground font-medium">Next.js</span>,{" "}
-            <span className="text-foreground font-medium">backend systems</span>,{" "}
-            <span className="text-foreground font-medium">security</span>, and{" "}
-            <span className="text-foreground font-medium">scalability</span> at the core.
+            Software Engineer at IIB owning{" "}
+            <span className="text-foreground font-medium">CI/CD for 20+ production services</span>{" "}
+            — pipelines, quality &amp; security gates,{" "}
+            <span className="text-foreground font-medium">Kubernetes</span> and{" "}
+            <span className="text-foreground font-medium">AWS</span> projects.
           </p>
 
           {/* CTA Buttons */}
@@ -119,7 +119,7 @@ export default function Home() {
             <Button href="/contact" variant="outline" size="lg">
               Contact Me
             </Button>
-            <Button href="/Vishwas_Resume_new.pdf" variant="outline" size="lg">
+            <Button href="/Vishwas_Amrutha_Resume.pdf" variant="outline" size="lg">
               <span className="flex items-center gap-2">
                 <svg
                   className="w-5 h-5"
@@ -163,7 +163,7 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             title="About Me"
-            subtitle="Full Stack Developer with experience building production-ready systems"
+            subtitle="Software Engineer at IIB — CI/CD, containers and production reliability"
           />
 
           {/* Professional Summary */}
@@ -174,29 +174,44 @@ export default function Home() {
               </h3>
               <div className="space-y-4 text-muted-foreground leading-relaxed">
                 <p>
-                  I am a Full Stack Developer with a focus on building{" "}
+                  I am a Software Engineer at the{" "}
                   <span className="text-foreground font-medium">
-                    production-ready applications
+                    Insurance Information Bureau of India (IIB)
                   </span>{" "}
-                  that are secure, scalable, and maintainable. My experience spans
-                  across both frontend and backend development, giving me complete
-                  ownership over the entire application lifecycle.
+                  in Hyderabad, where I own CI/CD for{" "}
+                  <span className="text-foreground font-medium">
+                    20+ production services
+                  </span>
+                  . I joined in August 2025 as a Graduate Engineer Trainee and was
+                  promoted to Software Engineer in August 2026.
                 </p>
                 <p>
-                  With expertise in modern frameworks like{" "}
-                  <span className="text-foreground font-medium">Next.js</span> and{" "}
-                  <span className="text-foreground font-medium">Angular</span>, along
-                  with backend technologies like{" "}
-                  <span className="text-foreground font-medium">FastAPI</span> and{" "}
-                  <span className="text-foreground font-medium">MS SQL Server</span>,
-                  I deliver end-to-end solutions that meet business requirements while
-                  following industry best practices.
+                  My day-to-day work is delivery and reliability:{" "}
+                  <span className="text-foreground font-medium">Bitbucket Pipelines</span>{" "}
+                  with{" "}
+                  <span className="text-foreground font-medium">
+                    SonarCloud/SonarQube quality gates
+                  </span>{" "}
+                  and{" "}
+                  <span className="text-foreground font-medium">
+                    Levo runtime API security checks
+                  </span>
+                  , UAT deployments, manual production approval, and troubleshooting
+                  across{" "}
+                  <span className="text-foreground font-medium">Docker</span>,{" "}
+                  <span className="text-foreground font-medium">Kubernetes</span>,{" "}
+                  <span className="text-foreground font-medium">Linux</span>, Nginx
+                  and Apache/Tomcat, with Python automation.
                 </p>
                 <p>
-                  Security is at the core of my development philosophy. I have designed
-                  and implemented comprehensive authentication systems, rate limiting
-                  mechanisms, and account lockout features to protect applications from
-                  unauthorized access and automated attacks.
+                  Outside work I build project-based cloud platforms on{" "}
+                  <span className="text-foreground font-medium">AWS</span> with{" "}
+                  <span className="text-foreground font-medium">Terraform</span>,{" "}
+                  <span className="text-foreground font-medium">EKS</span>, GitOps
+                  (Argo CD, Helm) and observability (Prometheus, Grafana,
+                  OpenTelemetry, Jaeger) — labelled as projects below, not
+                  professional tenure. A development background (Next.js, FastAPI)
+                  helps me debug the services I ship.
                 </p>
               </div>
             </div>
@@ -210,7 +225,7 @@ export default function Home() {
             <div className="space-y-4">
               {experience.map((exp) => (
                 <div
-                  key={exp.company}
+                  key={exp.company + exp.role}
                   className="bg-card border border-border rounded-2xl p-6 hover:border-primary/30 transition-all duration-300"
                 >
                   <div className="flex flex-wrap items-start justify-between gap-2 mb-2">
@@ -298,7 +313,7 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             title="Projects"
-            subtitle="A selection of production projects showcasing my experience in web development, backend systems, and security implementation."
+            subtitle="Production CI/CD work at IIB, plus project-based AWS, Kubernetes and DevSecOps builds."
           />
 
           {/* Projects Grid */}
@@ -310,13 +325,13 @@ export default function Home() {
 
           {/* CTA */}
           <div className="mt-16">
-            <div className="bg-gradient-to-r from-primary/10 via-purple-500/10 to-primary/10 rounded-2xl p-8 text-center">
+            <div className="bg-secondary border border-border rounded-2xl p-8 text-center">
               <h3 className="text-xl font-semibold mb-4">
                 Interested in working together?
               </h3>
               <p className="text-muted-foreground mb-6 max-w-2xl mx-auto">
-                I am always open to discussing new projects, creative ideas, or
-                opportunities to be part of your vision.
+                I am open to DevOps, Cloud, SRE and Platform opportunities — happy to
+                walk through my pipeline, Kubernetes and AWS project work.
               </p>
               <Button href="/contact" variant="primary" size="lg">
                 Get in Touch

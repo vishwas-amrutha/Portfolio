@@ -43,7 +43,7 @@ export function Header() {
                         href="/"
                         className="text-xl font-bold gradient-text hover:opacity-80 transition-opacity"
                     >
-                        Portfolio
+                        Vishwas Amrutha
                     </Link>
 
                     {/* Desktop Navigation */}
