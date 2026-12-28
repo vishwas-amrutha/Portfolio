@@ -12,36 +12,39 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: "Portfolio | Full Stack Developer",
-    template: "%s | Portfolio",
+    default: "Vishwas Amrutha | DevOps & Cloud Engineer",
+    template: "%s | Vishwas Amrutha",
   },
   description:
-    "Full Stack Developer specializing in Next.js, backend systems, security, and scalable architecture. Building production-ready applications with a focus on performance and security.",
+    "Software Engineer at Insurance Information Bureau of India owning CI/CD for 20+ production services. DevOps, Kubernetes, Docker, AWS, Terraform and observability.",
   keywords: [
-    "Full Stack Developer",
-    "Web Developer",
-    "Next.js",
-    "TypeScript",
-    "FastAPI",
-    "Angular",
-    "Security",
-    "Backend Development",
+    "DevOps Engineer",
+    "Cloud Engineer",
+    "SRE",
+    "CI/CD",
+    "Kubernetes",
+    "Docker",
+    "AWS",
+    "Terraform",
+    "GitOps",
+    "Observability",
+    "DevSecOps",
   ],
-  authors: [{ name: "Developer" }],
-  creator: "Developer",
+  authors: [{ name: "Vishwas Amrutha" }],
+  creator: "Vishwas Amrutha",
   openGraph: {
     type: "website",
     locale: "en_US",
-    siteName: "Portfolio",
-    title: "Portfolio | Full Stack Developer",
+    siteName: "Vishwas Amrutha",
+    title: "Vishwas Amrutha | DevOps & Cloud Engineer",
     description:
-      "Full Stack Developer specializing in Next.js, backend systems, security, and scalable architecture.",
+      "CI/CD ownership for 20+ production services at IIB. Kubernetes, Docker, AWS, Terraform, GitOps and observability.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Portfolio | Full Stack Developer",
+    title: "Vishwas Amrutha | DevOps & Cloud Engineer",
     description:
-      "Full Stack Developer specializing in Next.js, backend systems, security, and scalable architecture.",
+      "CI/CD ownership for 20+ production services at IIB. Kubernetes, Docker, AWS, Terraform, GitOps and observability.",
   },
   robots: {
     index: true,

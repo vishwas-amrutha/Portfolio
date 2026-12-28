@@ -4,16 +4,28 @@ import { MetadataRoute } from "next";
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-    const baseUrl = "https://example.com"; // Replace with your actual domain
-    // Use a fixed date for static builds to avoid cache invalidation
-    const lastModified = new Date("2026-01-11");
+    // Set NEXT_PUBLIC_SITE_URL once the new domain is bought and deployed.
+    const baseUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "";
+    const lastModified = new Date("2026-12-28");
 
     return [
         {
-            url: baseUrl,
+            url: `${baseUrl}/`,
             lastModified,
             changeFrequency: "monthly",
             priority: 1,
+        },
+        {
+            url: `${baseUrl}/about`,
+            lastModified,
+            changeFrequency: "monthly",
+            priority: 0.8,
+        },
+        {
+            url: `${baseUrl}/projects`,
+            lastModified,
+            changeFrequency: "monthly",
+            priority: 0.8,
         },
         {
             url: `${baseUrl}/contact`,

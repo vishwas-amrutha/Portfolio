@@ -6,7 +6,7 @@ import { projects } from "@/data/projects";
 export const metadata: Metadata = {
     title: "Projects",
     description:
-        "Explore my portfolio of production projects including web development with Next.js, authentication systems, and security-focused backend solutions.",
+        "Production CI/CD at IIB and project-based AWS, EKS, Terraform, GitOps, observability and DevSecOps builds.",
 };
 
 export default function ProjectsPage() {
@@ -17,7 +17,7 @@ export default function ProjectsPage() {
                 <div className="animate-fade-in">
                     <SectionHeading
                         title="Projects"
-                        subtitle="A selection of production projects showcasing my experience in web development, backend systems, and security implementation."
+                        subtitle="Production CI/CD work at IIB, plus project-based AWS, Kubernetes and DevSecOps builds."
                     />
                 </div>
 
@@ -35,14 +35,13 @@ export default function ProjectsPage() {
 
                 {/* Additional Info */}
                 <div className="mt-16 animate-fade-in delay-300">
-                    <div className="bg-gradient-to-r from-primary/10 via-purple-500/10 to-primary/10 rounded-2xl p-8 text-center">
+                    <div className="bg-secondary border border-border rounded-2xl p-8 text-center">
                         <h3 className="text-xl font-semibold mb-4">
                             Want to see more?
                         </h3>
                         <p className="text-muted-foreground mb-6 max-w-2xl mx-auto">
-                            These projects represent a sample of my work. I have experience across
-                            various domains and technologies. Feel free to reach out to discuss
-                            other projects or potential collaborations.
+                            More code and project work is on my GitHub. Feel free to reach out to
+                            discuss DevOps, Cloud, SRE or Platform opportunities.
                         </p>
                         <a
                             href="/contact"

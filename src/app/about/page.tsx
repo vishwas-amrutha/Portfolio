@@ -6,7 +6,7 @@ import { skillCategories } from "@/data/skills";
 export const metadata: Metadata = {
     title: "About",
     description:
-        "Learn about my experience building production-ready systems with frontend and backend ownership, security-conscious development, and scalable architecture.",
+        "Software Engineer at IIB owning CI/CD for 20+ production services — DevOps, Kubernetes, Docker, AWS projects and observability.",
 };
 
 export default function AboutPage() {
@@ -17,7 +17,7 @@ export default function AboutPage() {
                 <div className="animate-fade-in">
                     <SectionHeading
                         title="About Me"
-                        subtitle="Full Stack Developer with experience building production-ready systems"
+                        subtitle="Software Engineer at IIB — CI/CD, containers and production reliability"
                     />
                 </div>
 
@@ -29,30 +29,45 @@ export default function AboutPage() {
                         </h3>
                         <div className="space-y-4 text-muted-foreground leading-relaxed">
                             <p>
-                                I am a Full Stack Developer with a focus on building{" "}
-                                <span className="text-foreground font-medium">
-                                    production-ready applications
-                                </span>{" "}
-                                that are secure, scalable, and maintainable. My experience spans
-                                across both frontend and backend development, giving me complete
-                                ownership over the entire application lifecycle.
-                            </p>
-                            <p>
-                                With expertise in modern frameworks like{" "}
-                                <span className="text-foreground font-medium">Next.js</span> and{" "}
-                                <span className="text-foreground font-medium">Angular</span>, along
-                                with backend technologies like{" "}
-                                <span className="text-foreground font-medium">FastAPI</span> and{" "}
-                                <span className="text-foreground font-medium">MS SQL Server</span>,
-                                I deliver end-to-end solutions that meet business requirements while
-                                following industry best practices.
-                            </p>
-                            <p>
-                                Security is at the core of my development philosophy. I have designed
-                                and implemented comprehensive authentication systems, rate limiting
-                                mechanisms, and account lockout features to protect applications from
-                                unauthorized access and automated attacks.
-                            </p>
+                  I am a Software Engineer at the{" "}
+                  <span className="text-foreground font-medium">
+                    Insurance Information Bureau of India (IIB)
+                  </span>{" "}
+                  in Hyderabad, where I own CI/CD for{" "}
+                  <span className="text-foreground font-medium">
+                    20+ production services
+                  </span>
+                  . I joined in August 2025 as a Graduate Engineer Trainee and was
+                  promoted to Software Engineer in August 2026.
+                </p>
+                <p>
+                  My day-to-day work is delivery and reliability:{" "}
+                  <span className="text-foreground font-medium">Bitbucket Pipelines</span>{" "}
+                  with{" "}
+                  <span className="text-foreground font-medium">
+                    SonarCloud/SonarQube quality gates
+                  </span>{" "}
+                  and{" "}
+                  <span className="text-foreground font-medium">
+                    Levo runtime API security checks
+                  </span>
+                  , UAT deployments, manual production approval, and troubleshooting
+                  across{" "}
+                  <span className="text-foreground font-medium">Docker</span>,{" "}
+                  <span className="text-foreground font-medium">Kubernetes</span>,{" "}
+                  <span className="text-foreground font-medium">Linux</span>, Nginx
+                  and Apache/Tomcat, with Python automation.
+                </p>
+                <p>
+                  Outside work I build project-based cloud platforms on{" "}
+                  <span className="text-foreground font-medium">AWS</span> with{" "}
+                  <span className="text-foreground font-medium">Terraform</span>,{" "}
+                  <span className="text-foreground font-medium">EKS</span>, GitOps
+                  (Argo CD, Helm) and observability (Prometheus, Grafana,
+                  OpenTelemetry, Jaeger) — labelled as projects below, not
+                  professional tenure. A development background (Next.js, FastAPI)
+                  helps me debug the services I ship.
+                </p>
                         </div>
                     </div>
                 </section>
@@ -108,7 +123,7 @@ export default function AboutPage() {
                             </div>
                             <h4 className="text-lg font-semibold mb-2">Security First</h4>
                             <p className="text-muted-foreground text-sm">
-                                Every feature is built with security considerations from the ground up
+                                Quality and security gates belong in the pipeline, not after release
                             </p>
                         </div>
                         <div className="bg-card border border-border rounded-2xl p-6 hover:border-primary/30 transition-all duration-300">
@@ -127,9 +142,9 @@ export default function AboutPage() {
                                     />
                                 </svg>
                             </div>
-                            <h4 className="text-lg font-semibold mb-2">Clean Code</h4>
+                            <h4 className="text-lg font-semibold mb-2">Automate the Repeatable</h4>
                             <p className="text-muted-foreground text-sm">
-                                Writing maintainable, well-documented code that teams can build upon
+                                Pipelines and scripts over manual steps — repeatable, reviewable releases
                             </p>
                         </div>
                         <div className="bg-card border border-border rounded-2xl p-6 hover:border-primary/30 transition-all duration-300">
@@ -150,7 +165,7 @@ export default function AboutPage() {
                             </div>
                             <h4 className="text-lg font-semibold mb-2">Continuous Growth</h4>
                             <p className="text-muted-foreground text-sm">
-                                Always learning new technologies and improving existing skills
+                                Hands-on projects, labs and revision to keep cloud skills current
                             </p>
                         </div>
                     </div>

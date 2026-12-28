@@ -48,11 +48,6 @@ export function ProjectCard({ project }: ProjectCardProps) {
                             rel="noopener noreferrer"
                             className="inline-flex items-center gap-2 px-4 py-2 bg-gray-200 text-gray-800 border border-gray-300 rounded-lg text-base font-medium hover:bg-gray-300 transition-all shadow-md hover:shadow-lg"
                         >
-                            <img
-                                src="/iib-logo.png"
-                                alt="IIB"
-                                className="w-7 h-7 object-contain"
-                            />
                             Visit Website
                             <svg
                                 className="w-4 h-4"
