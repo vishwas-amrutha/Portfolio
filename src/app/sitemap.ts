@@ -5,7 +5,7 @@ export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
     // Set NEXT_PUBLIC_SITE_URL once the new domain is bought and deployed.
-    const baseUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "";
+    const baseUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.vishwasamrutha.online";
     const lastModified = new Date("2026-12-28");
 
     return [
