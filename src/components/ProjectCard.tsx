@@ -27,8 +27,8 @@ export function ProjectCard({ project }: ProjectCardProps) {
                 </span>
                 {project.projectType && (
                     <span className={`text-xs font-medium px-2 py-0.5 rounded-full ${project.projectType === "work"
-                            ? "bg-blue-500/10 text-blue-500 border border-blue-500/20"
-                            : "bg-green-500/10 text-green-500 border border-green-500/20"
+                            ? "bg-primary/10 text-primary border border-primary/20"
+                            : "bg-secondary text-muted-foreground border border-border"
                         }`}>
                         {project.projectType === "work" ? `@ ${project.companyName || "Work"}` : "Personal Project"}
                     </span>

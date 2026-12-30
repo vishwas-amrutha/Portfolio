@@ -3,18 +3,18 @@
 import { useEffect, useState } from "react";
 
 export function ThemeToggle() {
-    const [isDark, setIsDark] = useState(true);
+    const [isDark, setIsDark] = useState(false);
     const [mounted, setMounted] = useState(false);
 
     useEffect(() => {
         setMounted(true);
         // Check localStorage or system preference
-        const stored = localStorage.getItem("theme");
+        const stored = localStorage.getItem("theme-v2");
         if (stored) {
             setIsDark(stored === "dark");
         } else {
-            // Default to dark theme
-            setIsDark(true);
+            // Default to light (white) theme
+            setIsDark(false);
         }
     }, []);
 
@@ -23,10 +23,10 @@ export function ThemeToggle() {
 
         if (isDark) {
             document.documentElement.classList.add("dark");
-            localStorage.setItem("theme", "dark");
+            localStorage.setItem("theme-v2", "dark");
         } else {
             document.documentElement.classList.remove("dark");
-            localStorage.setItem("theme", "light");
+            localStorage.setItem("theme-v2", "light");
         }
     }, [isDark, mounted]);
 
@@ -50,7 +50,7 @@ export function ThemeToggle() {
             {isDark ? (
                 // Sun icon for light mode
                 <svg
-                    className="w-5 h-5 text-yellow-400"
+                    className="w-5 h-5 text-primary"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -65,7 +65,7 @@ export function ThemeToggle() {
             ) : (
                 // Moon icon for dark mode
                 <svg
-                    className="w-5 h-5 text-slate-700"
+                    className="w-5 h-5 text-foreground"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"

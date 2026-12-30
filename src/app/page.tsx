@@ -19,20 +19,11 @@ export default function Home() {
       <ScrollTopButton />
       {/* Hero Section */}
       <section className="min-h-[calc(100vh-4rem)] flex items-center justify-center relative overflow-hidden py-14 sm:py-16">
-        {/* Background gradient */}
-        <div className="absolute inset-0 bg-primary/[0.03]" />
-
-        {/* Animated circles */}
-        <div className="absolute top-1/4 left-1/4 w-64 h-64 bg-primary/10 rounded-full blur-3xl animate-pulse" />
-        <div className="absolute bottom-1/4 right-1/4 w-64 h-64 bg-primary/[0.04] rounded-full blur-3xl animate-pulse delay-500" />
-
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           {/* Profile Photo */}
           <div className="animate-fade-in mb-8">
             <div className="relative inline-block">
-              {/* Gradient border effect */}
-              <div className="absolute -inset-1 bg-primary/25 rounded-full blur opacity-75 animate-pulse-glow" />
-              <div className="relative w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48 rounded-full overflow-hidden border-4 border-background">
+              <div className="relative w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48 rounded-full overflow-hidden border-4 border-border">
                 <Image
                   src="/profile.jpeg"
                   alt="Vishwas Amrutha"
