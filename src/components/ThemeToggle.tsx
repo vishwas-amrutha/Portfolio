@@ -9,7 +9,7 @@ export function ThemeToggle() {
     useEffect(() => {
         setMounted(true);
         // Check localStorage or system preference
-        const stored = localStorage.getItem("theme-v2");
+        const stored = localStorage.getItem("theme-v3");
         if (stored) {
             setIsDark(stored === "dark");
         } else {
@@ -23,10 +23,10 @@ export function ThemeToggle() {
 
         if (isDark) {
             document.documentElement.classList.add("dark");
-            localStorage.setItem("theme-v2", "dark");
+            localStorage.setItem("theme-v3", "dark");
         } else {
             document.documentElement.classList.remove("dark");
-            localStorage.setItem("theme-v2", "light");
+            localStorage.setItem("theme-v3", "light");
         }
     }, [isDark, mounted]);
 

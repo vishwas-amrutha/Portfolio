@@ -3,20 +3,20 @@
 /* Theme colors */
 :root {
   /* Light theme */
-  --background: #ffffff;
-  --foreground: #18181b;
-  --card: #ffffff;
-  --card-foreground: #18181b;
-  --primary: #0f766e;
+  --background: #faf7f2;
+  --foreground: #292524;
+  --card: #fffdf9;
+  --card-foreground: #292524;
+  --primary: #c2410c;
   --primary-foreground: #ffffff;
-  --secondary: #f4f4f5;
-  --secondary-foreground: #27272a;
-  --muted: #f4f4f5;
-  --muted-foreground: #52525b;
-  --accent: #f0fdfa;
-  --accent-foreground: #115e59;
-  --border: #e4e4e7;
-  --ring: #0f766e;
+  --secondary: #f5efe6;
+  --secondary-foreground: #44403c;
+  --muted: #f5efe6;
+  --muted-foreground: #78716c;
+  --accent: #ffedd5;
+  --accent-foreground: #9a3412;
+  --border: #e7ddd0;
+  --ring: #c2410c;
 }
 
 .dark {
@@ -24,16 +24,16 @@
   --foreground: #fafafa;
   --card: #18181b;
   --card-foreground: #fafafa;
-  --primary: #2dd4bf;
-  --primary-foreground: #042f2e;
+  --primary: #fb923c;
+  --primary-foreground: #431407;
   --secondary: #27272a;
   --secondary-foreground: #fafafa;
   --muted: #27272a;
   --muted-foreground: #a1a1aa;
-  --accent: #134e4a;
-  --accent-foreground: #ccfbf1;
+  --accent: #431407;
+  --accent-foreground: #ffedd5;
   --border: #27272a;
-  --ring: #2dd4bf;
+  --ring: #fb923c;
 }
 
 @theme inline {
@@ -118,11 +118,11 @@ html {
 
   0%,
   100% {
-    box-shadow: 0 0 20px rgba(15, 118, 110, 0.25);
+    box-shadow: 0 0 20px rgba(194, 65, 12, 0.25);
   }
 
   50% {
-    box-shadow: 0 0 40px rgba(15, 118, 110, 0.4);
+    box-shadow: 0 0 40px rgba(194, 65, 12, 0.4);
   }
 }
 
@@ -166,7 +166,7 @@ html {
 
 /* Glass effect */
 .glass {
-  background: rgba(255, 255, 255, 0.92);
+  background: rgba(250, 247, 242, 0.92);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
 }
