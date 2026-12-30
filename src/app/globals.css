@@ -3,20 +3,20 @@
 /* Theme colors */
 :root {
   /* Light theme */
-  --background: #faf7f2;
-  --foreground: #292524;
-  --card: #fffdf9;
-  --card-foreground: #292524;
-  --primary: #c2410c;
+  --background: #fff9f0;
+  --foreground: #171412;
+  --card: #ffffff;
+  --card-foreground: #171412;
+  --primary: #a66a4d;
   --primary-foreground: #ffffff;
-  --secondary: #f5efe6;
-  --secondary-foreground: #44403c;
-  --muted: #f5efe6;
-  --muted-foreground: #78716c;
-  --accent: #ffedd5;
-  --accent-foreground: #9a3412;
-  --border: #e7ddd0;
-  --ring: #c2410c;
+  --secondary: #f3e9dc;
+  --secondary-foreground: #3f3833;
+  --muted: #f3e9dc;
+  --muted-foreground: #6f655c;
+  --accent: #f0e2d2;
+  --accent-foreground: #7c4a32;
+  --border: #e8dccb;
+  --ring: #a66a4d;
 }
 
 .dark {
@@ -166,7 +166,7 @@ html {
 
 /* Glass effect */
 .glass {
-  background: rgba(250, 247, 242, 0.92);
+  background: rgba(255, 249, 240, 0.92);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
 }
@@ -175,3 +175,7 @@ html {
   background: rgba(9, 9, 11, 0.92);
   border-bottom: 1px solid var(--border);
 }
+/* Nova-inspired */
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;font-weight:600;color:var(--primary)}
+.blob{border-radius:58% 42% 55% 45%/48% 58% 42% 52%}
+h1,h2,h3{letter-spacing:-.03em}

@@ -43,11 +43,11 @@ export function Footer() {
     const currentYear = new Date().getFullYear();
 
     return (
-        <footer className="border-t border-border mt-auto">
-            <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <footer className="bg-[#171412] text-white mt-auto rounded-t-[2rem]">
+            <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-10">
                 <div className="flex flex-col md:flex-row items-center justify-between gap-4">
                     {/* Copyright */}
-                    <p className="text-sm text-muted-foreground">
+                    <p className="text-sm text-white/70">
                         © {currentYear} Vishwas Amrutha. All rights reserved.
                     </p>
 
@@ -59,7 +59,7 @@ export function Footer() {
                                 href={link.href}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="p-2 rounded-lg text-muted-foreground hover:text-foreground hover:bg-secondary transition-all duration-200"
+                                className="p-2.5 rounded-full text-white/80 hover:text-white hover:bg-white/10 transition-all duration-200"
                                 aria-label={link.name}
                             >
                                 {link.icon}

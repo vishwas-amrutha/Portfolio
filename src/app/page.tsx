@@ -17,141 +17,71 @@ export default function Home() {
       <FloatingProjectsButton />
       {/* Scroll to top button for Projects section */}
       <ScrollTopButton />
-      {/* Hero Section */}
-      <section className="min-h-[calc(100vh-4rem)] flex items-center justify-center relative overflow-hidden py-14 sm:py-16">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
-          {/* Profile Photo */}
-          <div className="animate-fade-in mb-8">
-            <div className="relative inline-block">
-              <div className="relative w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48 rounded-full overflow-hidden border-4 border-border">
-                <Image
-                  src="/profile.jpeg"
-                  alt="Vishwas Amrutha"
-                  fill
-                  className="object-cover"
-                  priority
-                />
-              </div>
+      {/* Hero Section — Nova-inspired */}
+      <section className="relative overflow-hidden">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 pt-14 pb-10 lg:pt-20 lg:pb-16 grid lg:grid-cols-2 gap-12 items-center">
+          <div className="animate-fade-in">
+            <p className="eyebrow mb-6">CI/CD / Kubernetes / AWS</p>
+            <h1 className="text-5xl sm:text-6xl xl:text-7xl font-bold leading-[1.02]">
+              Reliable delivery for<br />
+              <span className="text-primary">production systems</span>
+            </h1>
+            <p className="mt-7 text-lg sm:text-xl text-muted-foreground max-w-xl leading-relaxed">
+              I am Vishwas Amrutha, a Software Engineer at IIB in Hyderabad owning CI/CD for 20+ production services — pipelines, quality and security gates, Kubernetes and AWS projects.
+            </p>
+            <div className="mt-9 flex flex-wrap gap-3">
+              <Button href="#projects" variant="primary" size="lg">See selected work</Button>
+              <Button href="/Vishwas_Amrutha_Resume.pdf" variant="outline" size="lg">Download resume</Button>
+            </div>
+            <div className="mt-14 flex flex-wrap items-center gap-x-8 gap-y-3 text-sm font-semibold tracking-widest text-muted-foreground/70">
+              <span className="font-normal tracking-normal">Working with</span>
+              <span>KUBERNETES</span><span>DOCKER</span><span>AWS</span><span>TERRAFORM</span><span>ARGO CD</span>
             </div>
           </div>
-
-          {/* Name */}
-          <div className="animate-fade-in delay-100 mb-2">
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-foreground">
-              Vishwas Amrutha
-            </h2>
+          <div className="relative mx-auto w-full max-w-[560px] animate-fade-in delay-200">
+            <div className="blob overflow-hidden aspect-[4/5] sm:aspect-[5/5] bg-secondary">
+              <Image src="/profile.jpeg" alt="Vishwas Amrutha" fill className="object-cover" priority />
+            </div>
           </div>
-
-          {/* Location */}
-          <div className="animate-fade-in delay-100 mb-4">
-            <span className="inline-flex items-center gap-1.5 text-muted-foreground text-sm">
-              <svg
-                className="w-4 h-4"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
-                />
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
-                />
-              </svg>
-              Hyderabad, India
-            </span>
+        </div>
+        <div className="max-w-7xl mx-auto px-3 sm:px-6">
+          <div className="bg-[#171412] text-white rounded-t-[2rem] px-6 py-10 grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+            {[["20+","production services"],["5","projects listed"],["8.6","B.Tech CGPA"],["2025","joined IIB"]].map(([n,l])=>(
+              <div key={l} className="lg:border-r lg:border-white/15 last:border-0">
+                <div className="text-4xl sm:text-5xl font-bold text-[#c99a7c]">{n}</div>
+                <div className="mt-2 text-sm text-white/70">{l}</div>
+              </div>
+            ))}
           </div>
+        </div>
+      </section>
 
-          {/* Main heading */}
-          <div className="animate-fade-in delay-200">
-            <p className="text-primary font-medium mb-4 tracking-wide">
-              Welcome to my portfolio
-            </p>
-            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6">
-              <span className="gradient-text">DevOps &amp; Cloud Engineer</span>
-            </h1>
+      {/* Expertise — numbered, Nova services style */}
+      <section className="py-20">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+          <p className="eyebrow mb-4">What I do</p>
+          <h2 className="text-4xl md:text-5xl font-bold">Turning pipelines into<br /><span className="text-primary">real outcomes</span></h2>
+          <p className="mt-5 text-lg text-muted-foreground max-w-2xl">End-to-end delivery support, from pipeline design to production troubleshooting and continued reliability.</p>
+          <div className="mt-12 grid md:grid-cols-2 xl:grid-cols-4 gap-px bg-border border border-border rounded-3xl overflow-hidden">
+            {[
+              ["01.","CI/CD ownership","Bitbucket Pipelines and GitHub Actions with quality gates, UAT deployments and controlled production releases."],
+              ["02.","Kubernetes & containers","Docker and Kubernetes deployments, troubleshooting, Nginx and Linux production support."],
+              ["03.","Cloud & GitOps","Project-based AWS with Terraform, EKS, Helm and Argo CD delivery."],
+              ["04.","Security & observability","SonarCloud, Levo, Prometheus, Grafana, OpenTelemetry and Jaeger in the delivery path."],
+            ].map(([n,t,d])=>(
+              <div key={n} className="bg-card p-7 hover:bg-secondary/60 transition-colors">
+                <div className="text-primary font-semibold">{n}</div>
+                <h3 className="mt-8 text-xl font-bold">{t}</h3>
+                <p className="mt-3 text-muted-foreground leading-relaxed">{d}</p>
+              </div>
+            ))}
           </div>
-
-          {/* Tagline */}
-          <p className="text-lg sm:text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto mb-10 animate-fade-in delay-200">
-            Software Engineer at IIB owning{" "}
-            <span className="text-foreground font-medium">CI/CD for 20+ production services</span>{" "}
-            — pipelines, quality &amp; security gates,{" "}
-            <span className="text-foreground font-medium">Kubernetes</span> and{" "}
-            <span className="text-foreground font-medium">AWS</span> projects.
-          </p>
-
-          {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 animate-fade-in delay-300">
-            <Button href="#projects" variant="primary" size="lg">
-              <span className="flex items-center gap-2">
-                View Projects
-                <svg
-                  className="w-5 h-5"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M17 8l4 4m0 0l-4 4m4-4H3"
-                  />
-                </svg>
-              </span>
-            </Button>
-            <Button href="/contact" variant="outline" size="lg">
-              Contact Me
-            </Button>
-            <Button href="/Vishwas_Amrutha_Resume.pdf" variant="outline" size="lg">
-              <span className="flex items-center gap-2">
-                <svg
-                  className="w-5 h-5"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
-                  />
-                </svg>
-                Download My Resume
-              </span>
-            </Button>
-          </div>
-
-          {/* Scroll indicator - consistent spacing */}
-          <a href="#about" className="mt-10 mb-8 animate-bounce block cursor-pointer">
-            <svg
-              className="w-6 h-6 text-muted-foreground mx-auto hover:text-primary transition-colors"
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={2}
-                d="M19 14l-7 7m0 0l-7-7m7 7V3"
-              />
-            </svg>
-          </a>
         </div>
       </section>
 
       {/* About Section */}
       <section id="about" className="py-20 border-t border-border">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           <SectionHeading
             title="About Me"
             subtitle="Software Engineer at IIB — CI/CD, containers and production reliability"
@@ -159,7 +89,7 @@ export default function Home() {
 
           {/* Professional Summary */}
           <div className="mb-16">
-            <div className="bg-card border border-border rounded-2xl p-6 md:p-8">
+            <div className="bg-card border border-border rounded-3xl p-6 md:p-8">
               <h3 className="text-xl font-semibold mb-4 text-card-foreground">
                 Professional Summary
               </h3>
@@ -217,7 +147,7 @@ export default function Home() {
               {experience.map((exp) => (
                 <div
                   key={exp.company + exp.role}
-                  className="bg-card border border-border rounded-2xl p-6 hover:border-primary/30 transition-all duration-300"
+                  className="bg-card border border-border rounded-3xl p-6 hover:border-primary/30 transition-all duration-300"
                 >
                   <div className="flex flex-wrap items-start justify-between gap-2 mb-2">
                     <div>
@@ -247,7 +177,7 @@ export default function Home() {
               {education.map((edu) => (
                 <div
                   key={edu.institution}
-                  className="bg-card border border-border rounded-2xl p-6 hover:border-primary/30 transition-all duration-300"
+                  className="bg-card border border-border rounded-3xl p-6 hover:border-primary/30 transition-all duration-300"
                 >
                   <div className="flex flex-wrap items-start justify-between gap-2">
                     <div>
@@ -279,7 +209,7 @@ export default function Home() {
               {skillCategories.map((category, index) => (
                 <div
                   key={category.name}
-                  className={`bg-card border border-border rounded-2xl p-6 hover:border-primary/30 transition-all duration-300 ${index === skillCategories.length - 1 && skillCategories.length % 2 !== 0
+                  className={`bg-card border border-border rounded-3xl p-6 hover:border-primary/30 transition-all duration-300 ${index === skillCategories.length - 1 && skillCategories.length % 2 !== 0
                     ? "md:col-span-2"
                     : ""
                     }`}
@@ -301,7 +231,7 @@ export default function Home() {
 
       {/* Projects Section */}
       <section id="projects" className="py-20 border-t border-border">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           <SectionHeading
             title="Projects"
             subtitle="Production CI/CD work at IIB, plus project-based AWS, Kubernetes and DevSecOps builds."
@@ -316,7 +246,7 @@ export default function Home() {
 
           {/* CTA */}
           <div className="mt-16">
-            <div className="bg-secondary border border-border rounded-2xl p-8 text-center">
+            <div className="bg-secondary border border-border rounded-3xl p-8 text-center">
               <h3 className="text-xl font-semibold mb-4">
                 Interested in working together?
               </h3>

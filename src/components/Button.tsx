@@ -23,15 +23,15 @@ export function Button({
     disabled = false,
 }: ButtonProps) {
     const baseStyles =
-        "inline-flex items-center justify-center font-medium rounded-lg transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 focus:ring-offset-background disabled:opacity-50 disabled:cursor-not-allowed";
+        "inline-flex items-center justify-center font-medium rounded-full transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 focus:ring-offset-background disabled:opacity-50 disabled:cursor-not-allowed";
 
     const variants = {
         primary:
-            "bg-primary text-primary-foreground hover:opacity-90 shadow-lg hover:shadow-xl",
+            "bg-[#171412] text-white hover:bg-[#a66a4d] shadow-lg",
         secondary:
             "bg-secondary text-secondary-foreground hover:bg-accent",
         outline:
-            "border-2 border-primary text-primary hover:bg-primary hover:text-primary-foreground",
+            "border border-[#d8c9b8] bg-white/60 text-foreground hover:border-[#171412]",
     };
 
     const sizes = {

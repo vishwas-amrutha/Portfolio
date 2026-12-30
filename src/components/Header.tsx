@@ -37,14 +37,14 @@ export function Header() {
 
     return (
         <header ref={menuRef} className="fixed top-0 left-0 right-0 z-50 glass">
-            <nav className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div className="flex items-center justify-between h-16">
+            <nav className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+                <div className="flex items-center justify-between h-[72px]">
                     {/* Logo */}
                     <Link
                         href="/"
-                        className="text-xl font-bold gradient-text hover:opacity-80 transition-opacity"
+                        className="text-base font-bold tracking-[0.28em] uppercase hover:opacity-70 transition-opacity"
                     >
-                        Vishwas Amrutha
+                        Vishwas
                     </Link>
 
                     {/* Desktop Navigation */}
@@ -72,8 +72,8 @@ export function Header() {
                                     key={link.href}
                                     href={link.href}
                                     onClick={handleClick}
-                                    className={`px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200 ${pathname === link.href
-                                        ? "bg-primary text-primary-foreground"
+                                    className={`px-4 py-2 rounded-full text-[15px] font-medium transition-all duration-200 ${pathname === link.href
+                                        ? "bg-[#171412] text-white"
                                         : "text-muted-foreground hover:text-foreground hover:bg-secondary"
                                         }`}
                                 >
@@ -81,9 +81,7 @@ export function Header() {
                                 </LinkComponent>
                             );
                         })}
-                        <div className="ml-4">
-                            <ThemeToggle />
-                        </div>
+                        <div className="ml-3 flex items-center gap-3"><ThemeToggle /><a href="/contact" className="bg-[#171412] text-white px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-[#a66a4d] transition-colors">Start a conversation</a></div>
                     </div>
 
                     {/* Mobile Menu Button */}
@@ -159,7 +157,7 @@ export function Header() {
                                         href={link.href}
                                         onClick={handleClick}
                                         className={`px-4 py-3 rounded-lg text-sm font-medium transition-all duration-200 ${pathname === link.href
-                                            ? "bg-primary text-primary-foreground"
+                                            ? "bg-[#171412] text-white"
                                             : "text-muted-foreground hover:text-foreground hover:bg-secondary"
                                             }`}
                                     >
