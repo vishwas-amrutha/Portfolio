@@ -1,10 +1,10 @@
 @import "tailwindcss";
 
-/* Theme colors */
+/* Light Nova theme only */
 :root {
-  /* Light theme */
+  color-scheme: light;
   --background: #fff9f0;
-  --foreground: #171412;
+  --foreground: #1d1d1f;
   --card: #ffffff;
   --card-foreground: #171412;
   --primary: #a66a4d;
@@ -12,29 +12,13 @@
   --secondary: #f3e9dc;
   --secondary-foreground: #3f3833;
   --muted: #f3e9dc;
-  --muted-foreground: #6f655c;
+  --muted-foreground: #6e6e73;
   --accent: #f0e2d2;
   --accent-foreground: #7c4a32;
-  --border: #e8dccb;
+  --border: rgba(60,45,30,.12);
   --ring: #a66a4d;
 }
 
-.dark {
-  --background: #09090b;
-  --foreground: #fafafa;
-  --card: #18181b;
-  --card-foreground: #fafafa;
-  --primary: #fb923c;
-  --primary-foreground: #431407;
-  --secondary: #27272a;
-  --secondary-foreground: #fafafa;
-  --muted: #27272a;
-  --muted-foreground: #a1a1aa;
-  --accent: #431407;
-  --accent-foreground: #ffedd5;
-  --border: #27272a;
-  --ring: #fb923c;
-}
 
 @theme inline {
   --color-background: var(--background);
@@ -62,7 +46,10 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-inter), system-ui, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", var(--font-inter), "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  letter-spacing: -0.01em;
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
@@ -71,23 +58,6 @@ html {
   scroll-behavior: smooth;
 }
 
-/* Custom scrollbar for dark mode */
-.dark ::-webkit-scrollbar {
-  width: 10px;
-}
-
-.dark ::-webkit-scrollbar-track {
-  background: #18181b;
-}
-
-.dark ::-webkit-scrollbar-thumb {
-  background: #3f3f46;
-  border-radius: 5px;
-}
-
-.dark ::-webkit-scrollbar-thumb:hover {
-  background: #52525b;
-}
 
 /* Animation utilities */
 @keyframes fadeIn {
@@ -164,18 +134,22 @@ html {
   color: var(--primary);
 }
 
-/* Glass effect */
+/* Apple-style frosted glass */
 .glass {
-  background: rgba(255, 249, 240, 0.92);
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--border);
+  background: rgba(255, 249, 240, 0.72);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid rgba(60,45,30,.08);
+  box-shadow: 0 1px 24px rgba(60,45,30,.04);
 }
+::selection { background: rgba(166,106,77,.25); }
+.bg-card { box-shadow: 0 2px 20px rgba(60,45,30,.05), 0 1px 3px rgba(60,45,30,.04); }
+a, button { -webkit-tap-highlight-color: transparent; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 
-.dark .glass {
-  background: rgba(9, 9, 11, 0.92);
-  border-bottom: 1px solid var(--border);
-}
 /* Nova-inspired */
 .eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;font-weight:600;color:var(--primary)}
 .blob{border-radius:58% 42% 55% 45%/48% 58% 42% 52%}
 h1,h2,h3{letter-spacing:-.03em}
+
+h1{letter-spacing:-.04em} h2{letter-spacing:-.035em} p{line-height:1.65}

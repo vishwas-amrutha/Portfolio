@@ -19,7 +19,7 @@ export default function Home() {
       <ScrollTopButton />
       {/* Hero Section — Nova-inspired */}
       <section className="relative overflow-hidden">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 pt-14 pb-10 lg:pt-20 lg:pb-16 grid lg:grid-cols-2 gap-12 items-center">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 pt-16 pb-14 lg:pt-28 lg:pb-24 grid lg:grid-cols-2 gap-12 items-center">
           <div className="animate-fade-in">
             <p className="eyebrow mb-6">CI/CD / Kubernetes / AWS</p>
             <h1 className="text-5xl sm:text-6xl xl:text-7xl font-bold leading-[1.02]">
@@ -45,7 +45,7 @@ export default function Home() {
           </div>
         </div>
         <div className="max-w-7xl mx-auto px-3 sm:px-6">
-          <div className="bg-[#171412] text-white rounded-t-[2rem] px-6 py-10 grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+          <div className="bg-[#171412] text-white rounded-[2rem] px-6 py-12 shadow-[0_24px_60px_rgba(23,20,18,.18)] grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
             {[["20+","production services"],["5","projects listed"],["8.6","B.Tech CGPA"],["2025","joined IIB"]].map(([n,l])=>(
               <div key={l} className="lg:border-r lg:border-white/15 last:border-0">
                 <div className="text-4xl sm:text-5xl font-bold text-[#c99a7c]">{n}</div>
@@ -57,7 +57,7 @@ export default function Home() {
       </section>
 
       {/* Expertise — numbered, Nova services style */}
-      <section className="py-20">
+      <section className="py-24 md:py-32">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           <p className="eyebrow mb-4">What I do</p>
           <h2 className="text-4xl md:text-5xl font-bold">Turning pipelines into<br /><span className="text-primary">real outcomes</span></h2>
@@ -80,7 +80,7 @@ export default function Home() {
       </section>
 
       {/* About Section */}
-      <section id="about" className="py-20 border-t border-border">
+      <section id="about" className="py-24 md:py-32 border-t border-border">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           <SectionHeading
             title="About Me"
@@ -230,7 +230,7 @@ export default function Home() {
       </section>
 
       {/* Projects Section */}
-      <section id="projects" className="py-20 border-t border-border">
+      <section id="projects" className="py-24 md:py-32 border-t border-border">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           <SectionHeading
             title="Projects"
